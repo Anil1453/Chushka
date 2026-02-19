@@ -1,0 +1,25 @@
+﻿@model CHUSHKA.Models.Product
+
+@{
+    ViewData["Title"] = "Product Details";
+}
+
+<div class="box">
+    <h1>@Model.Name</h1>
+    <hr>
+
+    <div class="info">
+        <span>Type: @Model.Type</span>
+        <span>Price: $@Model.Price</span>
+    </div>
+    <hr>
+
+    <h3>Description</h3>
+    <p>@Model.Description</p>
+    <hr>
+
+    <h3>Actions</h3>
+    <form method="post" action="/Products/Order/@Model.Id">
+        <button class="btn">Order</button>
+    </form>
+</div>
